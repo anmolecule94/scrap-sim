@@ -1,0 +1,4 @@
+image,predicted_class,confidence,flag
+cardboard1.jpg,cardboard,0.9712590575218201,
+glass1.jpg,glass,0.9123468995094299,
+paper2.jpg,paper,0.9788919687271118,
